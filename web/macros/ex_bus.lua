@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- подписка на событие шины + реакция на rssi через state (фронты).
 meta{ desc = "on wifi.just_connected + rssi edge via state" }
 

@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-05 (19:58): ещё цвета + перебор эффектов.
 meta{ desc = "WTEST-05 19:58 colors B + effects" }
 

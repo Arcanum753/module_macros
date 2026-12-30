@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 // ============================================================
 // module_macros_engine.cpp — «барабан» сценариев (реальный Lua):
 // один Lua-интерпретатор, файл = чанк (тело тикает раз в секунду),

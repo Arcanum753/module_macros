@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-00: bootstrap. Первое валидное время (NTP/DS3231): TZ=UTC+3, macro, баннер.
 -- Только on time.synced (без условия) — чтобы не повторять на каждом реконнекте STA.
 meta{ desc = "WTEST-00 boot: tz+macro on sync" }

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 
 #ifndef _MODULE_MACROS_COMMON_MODULE_h
 #define _MODULE_MACROS_COMMON_MODULE_h

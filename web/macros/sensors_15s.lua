@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 meta{ desc = "sensors every 15s (cron */15)" }
 
 every("*/15 * * * * *", function()

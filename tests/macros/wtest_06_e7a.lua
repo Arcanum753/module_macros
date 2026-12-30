@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-06 (20:12): яркость границы + e7 ошибки/гейтинг + e7.save.
 meta{ desc = "WTEST-06 20:12 brightness+errors" }
 

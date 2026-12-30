@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 /*
  * cron_time_bridge.cpp — реализация функций времени для ccronexpr на базе
  * common/TimeLib. Время «наивное»/локальное (now() из TimeLib уже сдвинуто

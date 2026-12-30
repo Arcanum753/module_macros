@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-01 (19:00): автономный режим + гейт macro (DENIED/BAD_VALUE) + красный.
 meta{ desc = "WTEST-01 19:00 auto + gate" }
 

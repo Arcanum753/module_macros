@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-10 (20:29): финал — вернуть auto, сохранить, снимок, баннер END.
 meta{ desc = "WTEST-10 20:29 final" }
 

@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- события терминала и кнопки (полное совпадение спецификатора).
 meta{ desc = "term/button events" }
 

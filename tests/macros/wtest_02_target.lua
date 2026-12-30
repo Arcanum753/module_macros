@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-02 (19:10): target ap/sta + force_connect по двум слотам (оба роутера).
 meta{ desc = "WTEST-02 19:10 target/slot" }
 

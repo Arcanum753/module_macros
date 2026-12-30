@@ -1,3 +1,5 @@
+-- SPDX-License-Identifier: MIT
+-- Copyright (c) 2026 Samuil Germanovich Arkanum (https://t.me/Arcanum7)
 -- WTEST-04 (19:42): визуальный перебор цвета цифр (effect=mono) — каждые 2 мин.
 meta{ desc = "WTEST-04 19:42 colors A" }
 
